@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek balance",
+    "description": "Shows the DeepSeek balance in the status row under the composer and refreshes every 60 seconds. Hover to see whether today is all-day off-peak and which billing band is active now. The balance comes from the DEEPSEEK_API_KEY wallet on the Host; the popover opens upward over the composer."
+  }
+}

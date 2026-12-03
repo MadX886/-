@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek 余额",
+    "description": "在输入框下方的状态行显示 DeepSeek 余额，每 60 秒刷新；悬停查看今天是否全天优惠、当前处于高峰还是优惠时段。余额来自 Host 侧 DEEPSEEK_API_KEY 所属账户，浮层向上展开并暂时盖住输入框。"
+  }
+}
